@@ -6,7 +6,7 @@ st.set_page_config(page_title="Does Representation Pay in Hollywood?", layout="w
 
 PRIMARY_DATA_URL = "https://raw.githubusercontent.com/fivethirtyeight/data/master/bechdel/movies.csv"
 SECONDARY_DATA_URL = "https://raw.githubusercontent.com/fivethirtyeight/data/master/next-bechdel/nextBechdel_castGender.csv"
-REPO_URL = "YOUR_GITHUB_REPO_URL"
+REPO_URL = "https://github.com/JacobBirger/IS445FinalProject"
 
 st.title("Does Representation Pay? Inside Hollywood's Bechdel Test Numbers (1970–2013)")
 st.markdown("**Author / Group Member:** Jacob Birger")
